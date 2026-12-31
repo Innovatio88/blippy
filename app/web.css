@@ -1,0 +1,13 @@
+/* Only in the web version: bigger screens, a mouse, printing */
+#print { display: none; }
+#zoom { position: fixed; left: 12px; bottom: calc(var(--foot, 70px) + 12px); z-index: 4; display: flex; background: #22262be0; border-radius: 20px; } #zoom button { color: #fff; min-width: 46px; min-height: 40px; font-size: 22px; line-height: 1; border-radius: 20px; } #desk[hidden] ~ #zoom { display: none; }
+.apps { color: var(--accent); font-weight: 600; text-decoration: none; padding: 6px 12px; } .apps:focus-visible { outline: 3px solid var(--ink); border-radius: 8px; }
+@media (hover: hover) and (pointer: fine) {
+  button:not(:disabled) { cursor: pointer; } #desk.tool { cursor: crosshair; } .book img { -webkit-user-drag: none; }
+  #desk { scrollbar-gutter: stable; } #desk, #cgrid { scrollbar-width: auto; scrollbar-color: #9aa3ab transparent; } #desk::-webkit-scrollbar, #cgrid::-webkit-scrollbar { display: block; width: 14px; height: 14px; } #desk::-webkit-scrollbar-thumb, #cgrid::-webkit-scrollbar-thumb { background: #9aa3ab; border: 3px solid transparent; background-clip: content-box; border-radius: 8px; }
+  .word:hover, .plain:hover, #top button:not(.save):hover, #ptop button:hover, .big:not(:disabled):hover, #sheet .list button:hover, .book .face:hover { background: var(--press); } .main:hover, #top .save:hover { filter: brightness(.92); } #zoom button:hover { background: #000; }
+}
+@media print {
+  html, body { height: auto !important; overflow: visible !important; background: #fff !important; } body > *:not(#print) { display: none !important; }
+  #print { display: block; } #print div { overflow: hidden; break-after: page; break-inside: avoid; } #print div:last-of-type { break-after: auto; } #print img { display: block; width: 100%; height: 100%; }
+}

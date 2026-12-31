@@ -1,0 +1,21 @@
+:root { --ink: #22262b; --soft: #5a636d; --line: #dadfe4; --desk: #f3f5f7; --accent: #c42458; --press: #a01c47; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--desk); color: var(--ink); font: 17px/1.55 "Segoe UI", system-ui, Roboto, sans-serif; }
+main { max-width: 860px; margin: 0 auto; padding: 56px 24px 48px; }
+header { display: flex; align-items: center; gap: 24px; margin-bottom: 36px; }
+header img { flex: none; }
+h1 { font-size: 40px; line-height: 1.1; margin: 0 0 6px; }
+header p { margin: 0; max-width: 34em; color: var(--soft); }
+h2 { font-size: 22px; margin: 0 0 4px; }
+.get { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 44px; }
+article { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+article p { margin: 0 0 10px; } article p:last-child { margin: 0; }
+article.web { grid-column: 1 / -1; border: 2px solid var(--accent); } article.web .button { max-width: 360px; }
+.soft { color: var(--soft); font-size: 15px; }
+.button { display: block; margin: 18px 0; padding: 15px 18px; border-radius: 12px; background: var(--accent); color: #fff; font-weight: 600; text-align: center; text-decoration: none; }
+.button:hover { background: var(--press); }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 6px; }
+ul { margin: 12px 0 18px; padding-left: 22px; } li { margin: 5px 0; }
+footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 15px; color: var(--soft); }
+footer a { color: var(--accent); } summary { cursor: pointer; padding: 6px 0; } code { font: 13px/1.5 Consolas, monospace; overflow-wrap: anywhere; }
+@media (max-width: 680px) { main { padding: 32px 18px 40px; } header { gap: 16px; align-items: flex-start; margin-bottom: 28px; } header img { width: 64px; height: 64px; } h1 { font-size: 32px; } .get { grid-template-columns: 1fr; } .get article:last-child { order: -1; } .get article.web { order: -2; } article.web .button { max-width: none; } }

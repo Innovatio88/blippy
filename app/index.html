@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, interactive-widget=resizes-content">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self' data: blob:; connect-src 'self' blob:">
+<title>Blippy</title>
+<meta name="description" content="Open, mark up, sign and edit PDF, Word and Excel files in your browser. Nothing is uploaded.">
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="web.css">
+<script src="web.js"></script>
+</head>
+<body>
+<main id="home">
+  <img id="logo" src="logo.svg" alt="">
+  <h1>Blippy</h1>
+  <p class="soft">View and edit PDF, Word and Excel files</p>
+  <div class="two"><button id="open" class="main">Open a file</button><button id="scan" class="plain">Scan</button></div>
+  <div id="news" hidden></div>
+  <div id="drafts"></div>
+  <section id="library" aria-label="Library" hidden></section>
+  <p class="soft small">Your files stay in this browser. Nothing is uploaded.</p>
+  <a class="apps" href="../">Blippy for Windows and Android</a>
+  <button id="about" class="word">About Blippy</button>
+</main>
+<div id="desk" hidden><div id="stack"></div></div>
+<header id="top" hidden></header>
+<section id="calc" hidden aria-label="Spreadsheet"><div id="cgrid" tabindex="0" role="grid"><div id="cpad"><canvas id="ccanvas"></canvas></div></div><footer id="cbar"></footer></section>
+<button id="pill" hidden aria-label="Pages"></button>
+<footer id="bar" hidden></footer>
+<section id="pages" hidden aria-label="Pages"><header id="ptop"></header><div id="grid"></div><footer id="pbar"></footer></section>
+<section id="scanner" hidden aria-label="Scan"></section>
+<div id="say" role="status" aria-live="polite"></div>
+<div id="veil" hidden></div>
+<div id="sheet" hidden role="dialog" aria-modal="true"></div>
+<div id="print" aria-hidden="true"></div>
+<div id="busy" hidden><div class="spin"></div><span></span></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+Blippy is a private program. It includes these open-source libraries, unchanged:
+
+PDFsharp 6.2.4 (empira Software GmbH and contributors)  MIT License  https://github.com/empira/PDFsharp
+PdfPig 0.1.16 (UglyToad and contributors)  Apache License 2.0  https://github.com/UglyToad/PdfPig
+Microsoft.Bcl.HashCode, Microsoft.Extensions.DependencyInjection.Abstractions, Microsoft.Extensions.Logging.Abstractions, System.Buffers, System.Memory, System.Numerics.Vectors, System.Runtime.CompilerServices.Unsafe, System.Security.Cryptography.Pkcs (.NET Foundation)  MIT License  https://github.com/dotnet/runtime
+
+Pages are drawn by the PDF reader built into Windows.
+Stay on PDFsharp 6.2.x: later versions changed to a different license.
